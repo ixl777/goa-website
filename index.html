@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GOA — მიზნებზე ორიენტირებული აკადემია</title>
+  <meta name="description" content="Goal-Oriented Academy (GOA) — პროგრამირების, ალგორითმების, თამაშების შექმნისა და რობოტიკის აკადემია თბილისში. ზამთრის ბანაკი ბაკურიანში.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+
+  <!-- Шрифты: Noto Sans Georgian (грузинский текст) и Silkscreen (пиксельный, как логотип GOA) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wdth,wght@62.5..100,100..900&family=Silkscreen&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">გადადი მთავარ შინაარსზე</a>
+
+  <!-- ===== Шапка (одинаковая на всех страницах) ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="GOA — მთავარი გვერდი">
+        <span class="logo" aria-hidden="true">GOA</span>
+        <span class="brand-name">Goal-Oriented Academy</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">მენიუ</button>
+
+      <nav class="site-nav" id="site-nav" aria-label="მთავარი მენიუ">
+        <a href="about.html">ჩვენ შესახებ</a>
+        <a href="courses.html">მიმართულებები</a>
+        <a href="camp.html">ბანაკი</a>
+        <a href="videos.html">ვიდეოები</a>
+        <a href="contact.html">კონტაქტი</a>
+        <a class="btn btn-small" href="https://m.me/nika11keshelava" target="_blank" rel="noopener">დარეგისტრირდი</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== Первый экран: заголовок и пиксельные горы с флагом-«целью» ===== -->
+    <section class="hero">
+      <div class="container">
+        <h1>
+          <span>მორჩი უაზროდ ყოფნას.</span>
+          <span>შემოუერთდი GOA-ს.</span>
+        </h1>
+        <p class="hero-lead">
+          GOA-ში ისწავლი პროგრამირებას და თანამედროვე ბიზნესისთვის მოთხოვნად ტექნოლოგიებს,
+          თან პიროვნულადაც გაძლიერდები. გაკვეთილები გვაქვს ონლაინაც და საბურთალოზე, ჩვენს ოფისშიც.
+        </p>
+        <div class="btn-row">
+          <a class="btn" href="https://m.me/nika11keshelava" target="_blank" rel="noopener">დარეგისტრირდი</a>
+          <a class="btn btn-dark" href="courses.html">ნახე მიმართულებები</a>
+        </div>
+      </div>
+
+      <img class="hero-mountains" src="img/mountains.svg" alt="" width="240" height="60">
+    </section>
+
+    <!-- ===== Цифры (продолжают «землю» под горами) ===== -->
+    <section class="facts" aria-label="GOA ციფრებში">
+      <div class="container facts-grid">
+        <p><strong>60K+</strong> გამომწერი Facebook-ზე</p>
+        <p><strong>100%</strong> რეკომენდაცია 88 შეფასებიდან</p>
+        <p><strong>10+</strong> ჩატარებული ჰაკათონი</p>
+        <p><strong>~400</strong> მოსწავლე ზაფხულის ბანაკში</p>
+      </div>
+    </section>
+
+    <!-- ===== Коротко о нас ===== -->
+    <section class="section">
+      <div class="container split">
+        <h2>აკადემია, რომელიც პერსონალურად მოგიდგება</h2>
+
+        <div class="split-text">
+          <p>
+            GOA (Goal-Oriented Academy) თბილისის აკადემიაა, სადაც ახალგაზრდები სწავლობენ პროგრამირებას,
+            ალგორითმებს, თამაშების შექმნას და რობოტიკას. ჩვენთვის მხოლოდ ცოდნა არ არის მთავარი:
+            თითოეულ მოსწავლეს ვეხმარებით, დაისახოს დიდი მიზანი და ბოლომდე მიიყვანოს.
+          </p>
+          <p>
+            GOA-ს შემქმნელი და დირექტორია ნიკა კეშელავა. ალგორითმებს და ხელოვნურ ინტელექტს ასწავლის
+            მათემატიკოსი და პროგრამისტი ზურაბ კუჭავა.
+          </p>
+          <a class="text-link" href="about.html">გაიცანი GOA უკეთ</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Направления (плитки со ссылками на страницу курсов) ===== -->
+    <section class="section section-white">
+      <div class="container">
+        <div class="section-head-row">
+          <div class="section-head">
+            <h2>მიმართულებები</h2>
+            <p>შვიდი მიმართულება: კოდიდან და რობოტებიდან დიზაინამდე და სპორტამდე.</p>
+          </div>
+          <a class="btn btn-dark" href="courses.html">ყველა მიმართულება</a>
+        </div>
+
+        <ul class="direction-grid">
+          <li><a class="direction-tile" href="courses.html#python"><span class="course-icon" aria-hidden="true">&gt;&gt;&gt;</span>Python პროგრამირება</a></li>
+          <li><a class="direction-tile" href="courses.html#web"><span class="course-icon" aria-hidden="true">&lt;/&gt;</span>ვებ-დეველოპმენტი</a></li>
+          <li><a class="direction-tile" href="courses.html#algorithms"><span class="course-icon" aria-hidden="true">O(n)</span>ალგორითმები და ხელოვნური ინტელექტი</a></li>
+          <li><a class="direction-tile" href="courses.html#games"><span class="course-icon" aria-hidden="true">1UP</span>თამაშების შექმნა Roblox Studio-ში</a></li>
+          <li><a class="direction-tile" href="courses.html#robotics"><span class="course-icon" aria-hidden="true">5V</span>რობოტიკა და ელექტრული ინჟინერია</a></li>
+          <li><a class="direction-tile" href="courses.html#thumbnails"><span class="course-icon" aria-hidden="true">CTR</span>Thumbnail-ის დიზაინი YouTube-ისთვის</a></li>
+          <li><a class="direction-tile" href="courses.html#martial-arts"><span class="course-icon" aria-hidden="true">MMA</span>საბრძოლო ხელოვნება</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Зимний лагерь (коротко) ===== -->
+    <section class="camp">
+      <div class="container camp-grid">
+        <div>
+          <p class="camp-days">4-10</p>
+          <p class="camp-month">იანვარი, ბაკურიანი</p>
+        </div>
+
+        <div class="camp-text">
+          <p class="badge">რეგისტრაცია გახსნილია</p>
+          <h2>ზამთრის ბანაკი ბაკურიანში</h2>
+          <p>
+            ერთი კვირა მთაში: სპორტი, გუნდური თამაშები და არაფორმალური განათლება.
+            ამ ზაფხულს ბაკურიანში 10 ნაკადად 400-მდე მოსწავლე წავიყვანეთ.
+          </p>
+
+          <!-- Счётчик дней заполняется в js/script.js. Без JavaScript он просто скрыт. -->
+          <p class="countdown" data-countdown="2027-01-04T09:00:00+04:00" hidden>
+            დაწყებამდე დარჩა <strong class="countdown-days">0</strong> დღე
+          </p>
+
+          <div class="btn-row">
+            <a class="btn" href="https://m.me/nika11keshelava" target="_blank" rel="noopener">დარეგისტრირდი ბანაკზე</a>
+            <a class="btn btn-light" href="camp.html">ბანაკის დეტალები</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Несколько видео ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head-row">
+          <div class="section-head">
+            <h2>ნახე, როგორ ვსწავლობთ</h2>
+            <p>ჰაკათონები, ღია შეხვედრები და სასაცილო მომენტები გაკვეთილებიდან.</p>
+          </div>
+          <a class="btn btn-dark" href="videos.html">ყველა ვიდეო</a>
+        </div>
+
+        <ul class="video-grid">
+          <li>
+            <a class="video" href="https://www.youtube.com/watch?v=7vXkzbDxd5A" target="_blank" rel="noopener">
+              <span class="video-thumb">
+                <img src="https://i.ytimg.com/vi/7vXkzbDxd5A/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+                <span class="video-time">8:15</span>
+              </span>
+              <span class="video-title">რა მოხდა მეათე ჰაკათონზე?</span>
+            </a>
+          </li>
+          <li>
+            <a class="video" href="https://www.youtube.com/watch?v=6pu26uxjyFw" target="_blank" rel="noopener">
+              <span class="video-thumb">
+                <img src="https://i.ytimg.com/vi/6pu26uxjyFw/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+                <span class="video-time">2:23:19</span>
+              </span>
+              <span class="video-title">პროგრამირების ფილოსოფია: ყველაზე საინტერესო შეხვედრა GOA-ში</span>
+            </a>
+          </li>
+          <li>
+            <a class="video" href="https://www.youtube.com/watch?v=wsIAKoJnTQk" target="_blank" rel="noopener">
+              <span class="video-thumb">
+                <img src="https://i.ytimg.com/vi/wsIAKoJnTQk/hqdefault.jpg" alt="" width="480" height="360" loading="lazy">
+                <span class="video-time">7:06</span>
+              </span>
+              <span class="video-title">სულ გაგიჟდნენ ეს ბავშვები: meme-ები გაკვეთილებიდან</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Как начать: 3 шага ===== -->
+    <section class="cta-band">
+      <div class="container">
+        <h2>როგორ დავიწყო?</h2>
+
+        <ol class="steps">
+          <li>
+            <h3>მოგვწერე Facebook-ზე</h3>
+            <p>პირად შეტყობინებაში გიპასუხებთ ყველა კითხვაზე და მოგიყვებით დეტალებს.</p>
+          </li>
+          <li>
+            <h3>აირჩიე მიმართულება</h3>
+            <p>ერთად შევარჩევთ კურსს შენი მიზნის მიხედვით და მოსახერხებელ განრიგს.</p>
+          </li>
+          <li>
+            <h3>დაიწყე სწავლა</h3>
+            <p>ონლაინ, სახლიდან, ან ჩვენს ოფისში, საბურთალოზე.</p>
+          </li>
+        </ol>
+
+        <div class="btn-row">
+          <a class="btn" href="https://m.me/nika11keshelava" target="_blank" rel="noopener">დარეგისტრირდი</a>
+          <a class="btn btn-light" href="https://www.youtube.com/watch?v=GXc3jbyiKCM" target="_blank" rel="noopener">ნახე ვიდეო, როგორ დარეგისტრირდე</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Подвал (одинаковый на всех страницах) ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo" aria-hidden="true">GOA</span>
+          <p class="footer-motto">GOA-ში შეუძლებელი არაფერია. ერთად მივაღწევთ დიად მიზნებს.</p>
+        </div>
+        <div>
+          <p class="footer-title">გვერდები</p>
+          <ul class="footer-links">
+            <li><a href="index.html">მთავარი</a></li>
+            <li><a href="about.html">ჩვენ შესახებ</a></li>
+            <li><a href="courses.html">მიმართულებები</a></li>
+            <li><a href="camp.html">ზამთრის ბანაკი</a></li>
+            <li><a href="videos.html">ვიდეოები</a></li>
+            <li><a href="contact.html">კონტაქტი</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-title">გამოგვყევი</p>
+          <ul class="footer-links">
+            <li><a href="https://www.facebook.com/nika11keshelava" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://www.instagram.com/goal_oriented_academy__goa/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.youtube.com/@Goal_Oriented_Academy__GOA" target="_blank" rel="noopener">YouTube</a></li>
+            <li><a href="https://www.facebook.com/nika1keshelava" target="_blank" rel="noopener">GOA Martial Arts</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> Goal-Oriented Academy • GOA</p>
+        <p>საბურთალო, შარტავას 43, თბილისი</p>
+        <p>არაოფიციალური საიტი, შექმნილია GOA-ს სტუდენტის მიერ</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
