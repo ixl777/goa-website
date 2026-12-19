@@ -1,34 +1,21 @@
-/* =========================================================
-   GOA — Goal-Oriented Academy
-   Стиль: пиксельный, как логотип GOA. Белый «снег», чёрный
-   текст, зелёный цвет бренда и горы Бакуриани с флагом-целью.
-   Один файл стилей для всех страниц сайта.
-   ========================================================= */
-
-
-/* ---------- 1. Переменные ---------- */
-
 :root {
-  /* цвета */
-  --snow: #F5F8F6;        /* фон страницы */
+  --snow: #F5F8F6;
   --white: #fff;
-  --ink: #000;            /* заголовки, логотип */
-  --text: #26312C;        /* основной текст */
-  --muted: #56645E;       /* второстепенный текст */
-  --green: #1FA35C;       /* цвет GOA */
+  --ink: #000;
+  --text: #26312C;
+  --muted: #56645E;
+  --green: #1FA35C;
   --green-hover: #2BBA6B;
-  --green-soft: #8BE3AE;  /* зелёный на тёмном фоне */
-  --mint: #E2F4EA;        /* светло-зелёный для наведения */
-  --forest: #0F4C33;      /* тёмно-зелёный: горы, цифры, лагерь */
-  --line: #C8D5CF;        /* тонкие линии */
+  --green-soft: #8BE3AE;
+  --mint: #E2F4EA;
+  --forest: #0F4C33;
+  --line: #C8D5CF;
 
-  /* шрифты */
   --font: "Noto Sans Georgian", system-ui, sans-serif;
   --pixel: "Silkscreen", "Noto Sans Georgian", monospace;
 
   --container: 1160px;
 
-  /* «пиксельные» скруглённые углы (ступеньками) */
   --notch: polygon(
     0 6px, 3px 6px, 3px 3px, 6px 3px, 6px 0,
     calc(100% - 6px) 0, calc(100% - 6px) 3px, calc(100% - 3px) 3px, calc(100% - 3px) 6px, 100% 6px,
@@ -36,9 +23,6 @@
     6px 100%, 6px calc(100% - 3px), 3px calc(100% - 3px), 3px calc(100% - 6px), 0 calc(100% - 6px)
   );
 }
-
-
-/* ---------- 2. Базовые стили ---------- */
 
 *,
 *::before,
@@ -48,7 +32,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 5.5rem; /* чтобы шапка не закрывала заголовки при переходе по якорю */
+  scroll-padding-top: 5.5rem;
 }
 
 body {
@@ -77,7 +61,7 @@ h3 {
   color: var(--ink);
   line-height: 1.12;
   font-weight: 800;
-  font-stretch: 75%; /* узкое начертание делает заголовки плотнее */
+  font-stretch: 75%;
 }
 
 h2 {
@@ -99,7 +83,6 @@ p {
   margin-inline: auto;
 }
 
-/* видимый фокус для клавиатуры */
 :focus-visible {
   outline: 3px solid var(--ink);
   outline-offset: 3px;
@@ -118,9 +101,6 @@ p {
 .skip-link:focus {
   top: 1rem;
 }
-
-
-/* ---------- 3. Кнопки, ссылки, логотип ---------- */
 
 .btn {
   display: inline-flex;
@@ -142,7 +122,7 @@ p {
 }
 
 .btn:active {
-  transform: translateY(2px); /* кнопка «нажимается» */
+  transform: translateY(2px);
 }
 
 .btn-dark {
@@ -174,14 +154,12 @@ p {
   gap: 0.75rem;
 }
 
-/* clip-path обрезает рамку фокуса, поэтому при фокусе снимаем его */
 .btn:focus-visible,
 .socials a:focus-visible,
 .nav-toggle:focus-visible {
   clip-path: none;
 }
 
-/* текстовая ссылка с зелёной чертой снизу */
 .text-link {
   padding-bottom: 2px;
   font-weight: 700;
@@ -193,7 +171,6 @@ p {
   border-bottom-color: var(--ink);
 }
 
-/* логотип: чёрный круг с пиксельными буквами и зелёным «пикселем» */
 .logo {
   position: relative;
   display: inline-grid;
@@ -218,9 +195,6 @@ p {
   height: 5px;
   background: var(--green);
 }
-
-
-/* ---------- 4. Шапка и меню ---------- */
 
 .site-header {
   position: sticky;
@@ -256,7 +230,7 @@ p {
 }
 
 .site-nav a {
-  white-space: nowrap; /* пункты меню не переносятся на две строки */
+  white-space: nowrap;
 }
 
 .site-nav a:not(.btn) {
@@ -271,7 +245,6 @@ p {
   border-bottom-color: var(--green);
 }
 
-/* текущая страница в меню */
 .site-nav a[aria-current="page"] {
   font-weight: 700;
   color: var(--ink);
@@ -282,14 +255,12 @@ p {
   display: none;
 }
 
-/* на средних экранах прячем подпись у логотипа, чтобы меню поместилось */
 @media (max-width: 1180px) {
   .brand-name {
     display: none;
   }
 }
 
-/* меню на телефонах и планшетах */
 @media (max-width: 960px) {
   .nav-toggle {
     display: inline-flex;
@@ -338,15 +309,11 @@ p {
   }
 }
 
-/* на телефоне подпись снова видна (меню спрятано за кнопкой) */
 @media (min-width: 421px) and (max-width: 960px) {
   .brand-name {
     display: inline;
   }
 }
-
-
-/* ---------- 5. Первый экран главной и горы ---------- */
 
 .hero {
   padding-top: clamp(3rem, 8vw, 6.5rem);
@@ -374,7 +341,6 @@ p {
   margin-top: 2rem;
 }
 
-/* картинка с горами: на узких экранах обрезается по бокам, флаг остаётся видимым */
 .hero-mountains {
   display: block;
   width: 100%;
@@ -383,9 +349,6 @@ p {
   object-fit: cover;
   object-position: 50% 100%;
 }
-
-
-/* ---------- 6. Заголовок внутренних страниц ---------- */
 
 .page-hero {
   padding-top: clamp(3rem, 7vw, 5.5rem);
@@ -410,7 +373,6 @@ p {
   margin-top: 1.75rem;
 }
 
-/* низкая полоска пиксельных холмов под заголовком */
 .ridge {
   display: block;
   width: 100%;
@@ -420,11 +382,8 @@ p {
   object-position: 50% 100%;
 }
 
-
-/* ---------- 7. Цифры ---------- */
-
 .facts {
-  margin-top: -1px; /* без щели между горами и полосой */
+  margin-top: -1px;
   padding: 2rem 0 2.75rem;
   background: var(--forest);
 }
@@ -459,9 +418,6 @@ p {
   }
 }
 
-
-/* ---------- 8. Общие стили секций ---------- */
-
 .section {
   padding: clamp(4rem, 9vw, 7rem) 0;
 }
@@ -480,7 +436,6 @@ p {
   color: var(--muted);
 }
 
-/* строка «заголовок слева — ссылка справа» */
 .section-head-row {
   display: flex;
   flex-wrap: wrap;
@@ -494,7 +449,6 @@ p {
   margin-bottom: 0;
 }
 
-/* две колонки: заголовок слева, текст справа */
 .split {
   display: grid;
   grid-template-columns: 5fr 7fr;
@@ -511,9 +465,6 @@ p {
     grid-template-columns: 1fr;
   }
 }
-
-
-/* ---------- 9. Цитата и принципы ---------- */
 
 .quote {
   margin: 2rem 0 0;
@@ -559,7 +510,6 @@ p {
   font-size: 1.2rem;
 }
 
-/* зелёный квадратик-«пиксель» перед заголовком */
 .principles h3::before {
   content: "";
   flex-shrink: 0;
@@ -573,13 +523,9 @@ p {
   color: var(--muted);
 }
 
-/* отступ, когда принципы идут после блока с текстом */
 .principles-spaced {
   margin-top: clamp(3rem, 6vw, 4.5rem);
 }
-
-
-/* ---------- 10. Направления: плитки на главной ---------- */
 
 .direction-grid {
   display: grid;
@@ -609,7 +555,6 @@ p {
   background: var(--mint);
 }
 
-/* чёрный квадрат с пиксельным значком */
 .course-icon {
   display: grid;
   place-items: center;
@@ -629,9 +574,6 @@ p {
   height: 60px;
   font-size: 0.95rem;
 }
-
-
-/* ---------- 11. Направления: подробная страница ---------- */
 
 .chips {
   display: flex;
@@ -706,7 +648,6 @@ p {
   clip-path: var(--notch);
 }
 
-/* список тем с зелёными квадратиками */
 .topic-list {
   margin: 0;
   padding: 0;
@@ -729,7 +670,6 @@ p {
   background: var(--green);
 }
 
-/* белая карточка с деталями курса */
 .course-meta {
   align-self: start;
   margin: 0;
@@ -791,14 +731,10 @@ p {
   }
 }
 
-
-/* ---------- 12. Зимний лагерь ---------- */
-
 .camp {
   padding: clamp(4rem, 9vw, 7rem) 0;
   color: #DCEBE3;
   background-color: var(--forest);
-  /* редкий пиксельный «снег» */
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' fill='%23fff' fill-opacity='.14' shape-rendering='crispEdges'%3E%3Crect x='14' y='22' width='4' height='4'/%3E%3Crect x='92' y='8' width='4' height='4'/%3E%3Crect x='150' y='48' width='4' height='4'/%3E%3Crect x='56' y='84' width='4' height='4'/%3E%3Crect x='128' y='120' width='4' height='4'/%3E%3Crect x='24' y='146' width='4' height='4'/%3E%3Crect x='84' y='164' width='4' height='4'/%3E%3C/svg%3E");
 }
 
@@ -864,12 +800,10 @@ p {
   color: #A9C9B8;
 }
 
-/* на странице лагеря тёмный блок стоит сразу под шапкой */
 .camp-hero h1 {
   font-size: clamp(2.4rem, 5.5vw, 4.2rem);
 }
 
-/* три факта о лагере: когда, где, сколько */
 .camp-facts {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -896,7 +830,6 @@ p {
   color: var(--ink);
 }
 
-/* итоги лета: большая цифра + текст */
 .results {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -928,9 +861,6 @@ p {
   }
 }
 
-
-/* ---------- 13. Шаги «как начать» ---------- */
-
 .cta-band {
   padding: clamp(4rem, 8vw, 6rem) 0;
   color: #C9D3CE;
@@ -961,7 +891,6 @@ p {
   counter-increment: step;
 }
 
-/* номер шага пиксельным шрифтом */
 .steps li::before {
   content: counter(step);
   display: block;
@@ -994,9 +923,6 @@ p {
   }
 }
 
-
-/* ---------- 14. Команда ---------- */
-
 .team {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -1006,7 +932,6 @@ p {
   list-style: none;
 }
 
-/* пиксельный «аватар» с инициалами */
 .member-avatar {
   display: grid;
   place-items: center;
@@ -1035,9 +960,6 @@ p {
   color: var(--muted);
 }
 
-
-/* ---------- 15. История (таймлайн) ---------- */
-
 .timeline {
   max-width: 48rem;
   margin: 0;
@@ -1055,7 +977,6 @@ p {
   padding-bottom: 0;
 }
 
-/* зелёный квадратик на линии */
 .timeline li::before {
   content: "";
   position: absolute;
@@ -1089,9 +1010,6 @@ p {
   color: var(--muted);
 }
 
-
-/* ---------- 16. Видео ---------- */
-
 .video-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -1116,7 +1034,6 @@ p {
   clip-path: var(--notch);
 }
 
-/* превью YouTube 4:3 с чёрными полосами — обрезаем до 16:9 */
 .video-thumb img {
   width: 100%;
   height: 100%;
@@ -1156,7 +1073,6 @@ p {
   text-underline-offset: 4px;
 }
 
-/* большое видео в начале страницы «ვიდეოები» */
 .featured-video {
   display: grid;
   grid-template-columns: 7fr 5fr;
@@ -1210,9 +1126,6 @@ p {
     grid-template-columns: 1fr;
   }
 }
-
-
-/* ---------- 17. Контакты ---------- */
 
 .contact-grid {
   display: grid;
@@ -1290,9 +1203,6 @@ p {
   }
 }
 
-
-/* ---------- 18. Вопросы и ответы (раскрываются без JavaScript) ---------- */
-
 .faq {
   max-width: 48rem;
   border-top: 2px solid var(--ink);
@@ -1319,7 +1229,6 @@ p {
   display: none;
 }
 
-/* пиксельный плюс / минус справа */
 .faq summary::after {
   content: "+";
   flex-shrink: 0;
@@ -1338,9 +1247,6 @@ p {
   margin: 0 0 1.25rem;
   color: var(--muted);
 }
-
-
-/* ---------- 19. Подвал ---------- */
 
 .site-footer {
   padding: clamp(3rem, 6vw, 4.5rem) 0 2rem;
@@ -1424,9 +1330,6 @@ p {
     grid-column: 1 / -1;
   }
 }
-
-
-/* ---------- 20. Если пользователь отключил анимации ---------- */
 
 @media (prefers-reduced-motion: reduce) {
   html {
