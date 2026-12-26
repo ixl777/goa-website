@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" shape-rendering="crispEdges">
-  <circle cx="16" cy="16" r="16" fill="#000"/>
-  <path fill="#fff" d="M5 11h6v2H5zM5 13h2v6H5zM9 15h2v4H9zM5 19h6v2H5zM13 11h6v2h-6zM13 13h2v6h-2zM17 13h2v6h-2zM13 19h6v2h-6zM21 11h6v2h-6zM21 13h2v8h-2zM25 13h2v8h-2zM23 15h2v2h-2z"/>
-  <rect x="22" y="5" width="3" height="3" fill="#1FA35C"/>
-</svg>
