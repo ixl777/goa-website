@@ -715,6 +715,88 @@ p {
   color: var(--muted);
 }
 
+.price-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-top: 2px solid var(--ink);
+}
+
+.price-table th,
+.price-table td {
+  padding: 1rem 0;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+}
+
+.price-table th + th,
+.price-table td {
+  width: 22%;
+  padding-left: 1rem;
+  text-align: right;
+}
+
+.price-table thead th {
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--muted);
+}
+
+.price-table tbody th {
+  font-size: 1.1rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--ink);
+}
+
+.price-table tbody a {
+  text-decoration: none;
+}
+
+.price-table tbody a:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--green);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+.price-table td {
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+  color: var(--forest);
+}
+
+.price-status {
+  display: block;
+  margin-top: 0.15rem;
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.price-table ~ .btn {
+  margin-top: 0.75rem;
+}
+
+@media (max-width: 560px) {
+  .price-table th + th,
+  .price-table td {
+    width: 26%;
+    padding-left: 0.6rem;
+  }
+
+  .price-table tbody th {
+    font-size: 1rem;
+  }
+
+  .price-table td {
+    font-size: 1.1rem;
+  }
+}
+
 @media (max-width: 820px) {
   .course-detail {
     grid-template-columns: 1fr;
